@@ -1,4 +1,4 @@
-# Wiki Groening Network
+# accueil
 
 Bienvenue sur le **Wiki Groening Network**, la bibliothèque officielle de toutes les informations essentielles concernant le serveur.
 
@@ -10,13 +10,13 @@ En vous connectant au serveur Groening Network, vous acceptez l'intégralité du
 
 ## Navigation rapide
 
-| Section | Description |
-|---------|-------------|
-| [Règlement global](reglement/global.md) | Règles RP, HRP et comportement général |
-| [Règlement illégal](reglement/illegal.md) | Gangs, organisations, braquages et activités criminelles |
-| [Services publics](reglement/services-publics.md) | LSPD, EMS, DOJ et administrations |
-| [Règlement entreprise](reglement/entreprise.md) | Jobs légaux, LTD, mécanos, restaurants |
-| [Touches & commandes](guides/touches-commandes.md) | Référence des commandes in-game |
+| Section                                            | Description                                              |
+| -------------------------------------------------- | -------------------------------------------------------- |
+| [Règlement global](global.md)                      | Règles RP, HRP et comportement général                   |
+| [Règlement illégal](illegal.md)                    | Gangs, organisations, braquages et activités criminelles |
+| [Services publics](services-publics.md)            | LSPD, EMS, DOJ et administrations                        |
+| [Règlement entreprise](entreprise.md)              | Jobs légaux, LTD, mécanos, restaurants                   |
+| [Touches & commandes](guides/touches-commandes.md) | Référence des commandes in-game                          |
 
 ## Besoin d'aide ?
 

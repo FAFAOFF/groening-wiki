@@ -1,12 +1,18 @@
-# Table des matières
+# Table of contents
+
+* [accueil](accueil.md)
 
 ## Règlement
 
-* [Règlement global](reglement/global.md)
-* [Règlement illégal](reglement/illegal.md)
-* [Règlement services publics](reglement/services-publics.md)
-* [Règlement entreprise](reglement/entreprise.md)
-* [Règlement événementiel](reglement/evenementiel.md)
+***
+
+* [Règlement global](global.md)
+* [Règlement événementiel](evenementiel.md)
+* [Règlement entreprise](entreprise.md)
+* [Règlement services publics](services-publics.md)
+* [Règlement illégal](illegal.md)
+
+## Group 1
 
 ## Guides joueurs
 
