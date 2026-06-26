@@ -1,0 +1,32 @@
+# Optionnel — Wiki.js (même techno que wiki.glife.fr)
+# Usage: docker compose -f docker-compose.wikijs.yml up -d
+# Interface: http://localhost:3000
+
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: wiki
+      POSTGRES_USER: wikijs
+      POSTGRES_PASSWORD: wikijs
+    volumes:
+      - wiki-db:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  wiki:
+    image: ghcr.io/requarks/wiki:2
+    ports:
+      - "3000:3000"
+    environment:
+      DB_TYPE: postgres
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_USER: wikijs
+      DB_PASS: wikijs
+      DB_NAME: wiki
+    depends_on:
+      - db
+    restart: unless-stopped
+
+volumes:
+  wiki-db:
